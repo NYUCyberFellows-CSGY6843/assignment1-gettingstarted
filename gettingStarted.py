@@ -98,10 +98,11 @@ if answer == "dns":
 
 #"What layer of the TCP/IP model does the protocol ICMP belong to? - The answer should be an integer number":
 answer = input("What layer of the TCP/IP model does the protocol ICMP belong to? - The answer should be an integer number: ")
-layer_of_dns = 3
+layer_of_icmp = 3
 
 if answer == "icmp":
     print(layer_of_icmp)
+
 
 
 
